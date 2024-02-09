@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
 #include "pong.h"
 #include <nova-cpp/game.h>
 #include <nova-cpp/keys.h>
