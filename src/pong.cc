@@ -10,6 +10,14 @@ Pong::Pong(nova::Game& game)
 	, mRightPlayerScore(0)
 	, mLeftWonLast(true)
 {
+	nova::Material* m = mGame.getMaterial("White");
+	nova::Scene* s = mGame.getActiveScene();
+	for (int i = 0; i < 30; ++i) {
+		nova::Actor* a = new nova::Actor();
+		a->setSprite(m, 8.0f, 8.0f);
+		a->setPosition(320.0f, 16.0f * i + 4.0f);
+		s->addActor(a);
+	}
 	mLeftPlayer = game.getActor("LeftPlayer");
 	mRightPlayer = game.getActor("RightPlayer");
 	mBall = game.getActor("Ball");
