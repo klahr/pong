@@ -8,6 +8,8 @@
 This is a traditional Pong implementation utilizing the Nova r8 game engine.
 
 ## Usage
+First install Nova r8 and the C++ bindings. Then follow these steps.
+
 ```bash
 $ git clone https://git.sr.ht:~klahr/pong
 $ cd pong
@@ -16,9 +18,7 @@ $ ./bin/pong
 ```
 
 ### Player 1
-Up: d
-Down: f
+Use `d` and `f` keys.
 
 ### Player 2
-Up: k
-Down: j
+Use `k` and `j` keys.
