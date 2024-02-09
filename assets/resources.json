@@ -1,0 +1,59 @@
+{
+  "textures": [
+    {
+      "id": "White",
+      "filename": "assets/textures/white.png"
+    }
+  ],
+  "materials": [
+    {
+      "id": "White",
+      "textures": [
+        "White"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "Play",
+      "actors": [
+        {
+          "id": "LeftPlayer",
+          "material": "White",
+          "size": {
+            "width": 16.0,
+            "height": 64.0
+          },
+          "position": {
+            "x": 8.0,
+            "y": 240.0
+          }
+        },
+        {
+          "id": "RightPlayer",
+          "material": "White",
+          "size": {
+            "width": 16.0,
+            "height": 64.0
+          },
+          "position": {
+            "x": 632.0,
+            "y": 240.0
+          }
+        },
+        {
+          "id": "Ball",
+          "material": "White",
+          "size": {
+            "width": 16.0,
+            "height": 16.0
+          },
+          "position": {
+            "x": 320.0,
+            "y": 240.0
+          }
+        }
+      ]
+    }
+  ]
+}
