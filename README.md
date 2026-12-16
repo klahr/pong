@@ -11,7 +11,7 @@ This is a traditional Pong implementation utilizing the Nova r8 game engine.
 First install Nova r8 and the C++ bindings. Then follow these steps.
 
 ```bash
-$ git clone https://git.sr.ht/~klahr/pong
+$ git clone https://github.com/klahr/pong
 $ cd pong
 $ make
 $ ./bin/pong
